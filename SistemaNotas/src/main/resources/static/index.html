@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Notas Escolares</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sistema de Notas Escolares</h1>
+        </header>
+        <section class="form-section">
+
+            <h2>Cadastrar Estudante</h2>
+             <form id="alunoForm">
+                
+                <div class="form-group">
+                    <label for="nome">Nome Completo do Estudante:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="disciplinas">
+                    <h3>Notas e Frequência por Disciplina</h3>
+
+                    <!--disciplina 1-->
+                    <div class="disciplina">
+                        <h4>Disciplina 1</h4>
+                        <div class="input-group">
+                            <label>Nota:</label>
+                            <input type="number" id="nota1" min="0" max="10" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Frequência (%):</label>
+                            <input type="number" id="freq1" min="0" max="100" required>
+                        </div>
+                    </div>
+
+
+                    <!--disciplina 2-->
+                    <div class="disciplina">
+                        <h4>Disciplina 2</h4>
+                        <div class="input-group">
+                            <label>Nota:</label>
+                            <input type="number" id="nota2" min="0" max="10" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Frequência (%):</label>
+                            <input type="number" id="freq2" min="0" max="100" required>
+                        </div>
+                    </div>
+
+
+                    <!--disciplina 3-->
+                    <div class="disciplina">
+                        <h4>Disciplina 3</h4>
+                        <div class="input-group">
+                            <label>Nota:</label>
+                            <input type="number" id="nota3" min="0" max="10" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Frequência (%):</label>
+                            <input type="number" id="freq3" min="0" max="100" required>
+                        </div>
+                    </div>
+
+
+                    <!--disciplina 4-->
+                    <div class="disciplina">
+                        <h4>Disciplina 4</h4>
+                        <div class="input-group">
+                            <label>Nota:</label>
+                            <input type="number" id="nota4" min="0" max="10" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Frequência (%):</label>
+                            <input type="number" id="freq4" min="0" max="100" required>
+                        </div>
+                    </div>
+
+
+                    <!--disciplina 5-->
+                    <div class="disciplina">
+                        <h4>Disciplina 5</h4>
+                        <div class="input-group">
+                            <label>Nota:</label>
+                            <input type="number" id="nota5" min="0" max="10" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Frequência (%):</label>
+                            <input type="number" id="freq5" min="0" max="100" required>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="submit">Cadastrar Aluno</button>
+                <button type="button" id="limparBtn" class="btn-secondary">Limpar Dados</button>
+
+            </form>
+        </section>
+
+        <section class="alunos-section">
+            <h2>Alunos Cadastrados</h2>
+            <div id="alunosList"></div>
+        </section>
+
+        <section class="relatorios-section">
+            <h2>Relatórios</h2>
+
+            <div class="relatorio-card">
+                <h3>Média da Turma por Disciplina</h3>
+                <div id="mediaDisciplinas"></div>
+            </div>
+
+            <div class="relatorio-card">
+                <h3>Média Geral da Turma</h3>
+                <div id="mediaGeral"></div>
+            </div>
+
+            <div class="relatorio-card alerta">
+                <h3>Alunos com Baixa Frequência (&lt;75%)</h3>
+                <div id="baixaFrequencia"></div>
+            </div>
+
+            <div class="relatorio-card destaque">
+                <h3>Alunos Acima da Média</h3>
+                <div id="acimaMedia"></div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
